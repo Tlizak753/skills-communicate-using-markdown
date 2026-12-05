@@ -13,3 +13,5 @@ Useful commands:
 git checkout -b start-blog
 git status
 ```
+
+<img src="https://octodex.github.com/images/original.png" alt="Octocat" width="200" align="right">

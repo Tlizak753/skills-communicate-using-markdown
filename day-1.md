@@ -7,3 +7,9 @@
 
 - [ ] Read about branches
 - [x] Write the first post
+Useful commands:
+
+```bash
+git checkout -b start-blog
+git status
+```
